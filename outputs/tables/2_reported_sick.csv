@@ -1,0 +1,5 @@
+species,at_risk,animals_sick,cases,pct_sick
+buffalo,76,0.0,0.0,0.0
+cattle,128,0.0,0.0,0.0
+chicken,961,0.0,0.0,0.0
+goat,336,71.0,71.0,21.13095238095238
