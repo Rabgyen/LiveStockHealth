@@ -1,0 +1,72 @@
+data_status,farmer_id,animal_id,species,date_first_noticed,reported_category,case_status,vet_confirmed,date_advice_sought,first_advice_source
+SYNTHETIC,LF002,G0001,goat,2026-09-06,digestive,recovered,no,2026-09-09,veterinarian
+SYNTHETIC,LF002,G0005,goat,2026-10-14,other,recovered,no,2026-10-18,livestock technician
+SYNTHETIC,LF003,G0006,goat,2026-09-27,respiratory,recovered,no,,no advice sought
+SYNTHETIC,LF003,G0009,goat,2026-09-17,digestive,recovered,yes,2026-09-26,veterinarian
+SYNTHETIC,LF004,G0011,goat,2026-09-08,hoof,recovered,no,2026-09-13,livestock technician
+SYNTHETIC,LF007,G0022,goat,2026-09-09,digestive,recovered,no,,no advice sought
+SYNTHETIC,LF009,G0030,goat,2026-09-01,other,recovered,no,2026-09-02,livestock technician
+SYNTHETIC,LF009,G0031,goat,2026-09-26,respiratory,recovered,no,2026-09-27,livestock technician
+SYNTHETIC,LF010,G0034,goat,2026-10-11,respiratory,recovered,yes,2026-10-27,livestock technician
+SYNTHETIC,LF011,G0036,goat,2026-08-08,respiratory,recovered,no,2026-08-09,veterinarian
+SYNTHETIC,LF011,G0038,goat,2026-08-14,parasitic,still ill,yes,2026-08-20,agrovet
+SYNTHETIC,LF013,G0043,goat,2026-09-26,digestive,recovered,no,,no advice sought
+SYNTHETIC,LF014,G0046,goat,2026-09-02,parasitic,still ill,no,,no advice sought
+SYNTHETIC,LF015,G0050,goat,2026-08-01,respiratory,recovered,no,2026-08-01,veterinarian
+SYNTHETIC,LF018,G0058,goat,2026-09-04,other,recovered,no,2026-09-09,livestock technician
+SYNTHETIC,LF018,G0059,goat,2026-09-07,respiratory,recovered,no,2026-09-11,agrovet
+SYNTHETIC,LF018,G0060,goat,2026-09-11,respiratory,still ill,no,2026-09-12,agrovet
+SYNTHETIC,LF018,G0064,goat,2026-10-18,digestive,recovered,no,2026-10-30,veterinarian
+SYNTHETIC,LF019,G0066,goat,2026-09-18,other,died,yes,2026-09-18,livestock technician
+SYNTHETIC,LF020,G0076,goat,2026-08-05,hoof,recovered,no,,no advice sought
+SYNTHETIC,LF022,G0079,goat,2026-09-06,other,recovered,no,,no advice sought
+SYNTHETIC,LF022,G0083,goat,2026-08-07,respiratory,recovered,no,,no advice sought
+SYNTHETIC,LF022,G0084,goat,2026-09-16,hoof,recovered,no,2026-09-16,livestock technician
+SYNTHETIC,LF024,G0095,goat,2026-09-14,other,recovered,yes,2026-09-23,veterinarian
+SYNTHETIC,LF025,G0101,goat,2026-10-07,digestive,recovered,no,2026-10-17,veterinarian
+SYNTHETIC,LF026,G0113,goat,2026-09-27,other,recovered,yes,2026-09-27,agrovet
+SYNTHETIC,LF030,G0120,goat,2026-08-21,digestive,still ill,yes,2026-08-27,agrovet
+SYNTHETIC,LF030,G0121,goat,2026-09-16,parasitic,still ill,no,2026-09-16,veterinarian
+SYNTHETIC,LF031,G0125,goat,2026-09-06,hoof,recovered,no,2026-09-09,agrovet
+SYNTHETIC,LF031,G0128,goat,2026-08-11,hoof,recovered,no,2026-08-16,veterinarian
+SYNTHETIC,LF032,G0130,goat,2026-09-06,digestive,recovered,no,2026-09-06,veterinarian
+SYNTHETIC,LF033,G0142,goat,2026-09-21,other,recovered,no,2026-09-23,veterinarian
+SYNTHETIC,LF034,G0144,goat,2026-10-12,digestive,recovered,no,,no advice sought
+SYNTHETIC,LF035,G0156,goat,2026-09-22,other,still ill,no,2026-09-30,veterinarian
+SYNTHETIC,LF036,G0162,goat,2026-10-08,hoof,recovered,no,2026-10-08,agrovet
+SYNTHETIC,LF037,G0165,goat,2026-10-25,respiratory,recovered,yes,2026-11-05,veterinarian
+SYNTHETIC,LF037,G0167,goat,2026-10-05,parasitic,recovered,no,,no advice sought
+SYNTHETIC,LF039,G0179,goat,2026-09-23,hoof,recovered,no,,no advice sought
+SYNTHETIC,LF041,G0183,goat,2026-10-13,other,recovered,yes,2026-10-24,agrovet
+SYNTHETIC,LF041,G0184,goat,2026-08-27,parasitic,recovered,no,2026-08-31,agrovet
+SYNTHETIC,LF043,G0187,goat,2026-08-06,digestive,died,no,,no advice sought
+SYNTHETIC,LF043,G0188,goat,2026-10-20,parasitic,recovered,no,,no advice sought
+SYNTHETIC,LF043,G0190,goat,2026-08-21,respiratory,recovered,no,,no advice sought
+SYNTHETIC,LF043,G0191,goat,2026-08-13,other,recovered,no,2026-08-17,livestock technician
+SYNTHETIC,LF044,G0194,goat,2026-09-04,parasitic,died,no,,no advice sought
+SYNTHETIC,LF044,G0195,goat,2026-10-14,respiratory,recovered,no,2026-10-21,agrovet
+SYNTHETIC,LF044,G0197,goat,2026-09-26,hoof,still ill,no,,no advice sought
+SYNTHETIC,LF045,G0205,goat,2026-09-09,digestive,still ill,no,2026-09-09,veterinarian
+SYNTHETIC,LF047,G0208,goat,2026-08-24,digestive,recovered,no,2026-08-24,veterinarian
+SYNTHETIC,LF050,G0225,goat,2026-10-27,parasitic,recovered,no,2026-11-12,agrovet
+SYNTHETIC,LF051,G0228,goat,2026-09-27,parasitic,recovered,yes,2026-09-28,livestock technician
+SYNTHETIC,LF052,G0235,goat,2026-10-12,other,recovered,no,2026-10-13,livestock technician
+SYNTHETIC,LF053,G0241,goat,2026-08-24,digestive,recovered,no,2026-08-25,livestock technician
+SYNTHETIC,LF054,G0250,goat,2026-10-08,respiratory,recovered,no,2026-10-09,veterinarian
+SYNTHETIC,LF055,G0253,goat,2026-08-15,parasitic,still ill,no,,no advice sought
+SYNTHETIC,LF055,G0254,goat,2026-10-08,digestive,still ill,yes,2026-10-13,veterinarian
+SYNTHETIC,LF057,G0260,goat,2026-10-20,respiratory,recovered,no,2026-10-20,livestock technician
+SYNTHETIC,LF059,G0271,goat,2026-08-10,parasitic,recovered,no,,no advice sought
+SYNTHETIC,LF062,G0280,goat,2026-09-05,respiratory,recovered,yes,2026-09-07,agrovet
+SYNTHETIC,LF066,G0284,goat,2026-08-05,digestive,recovered,no,2026-08-06,veterinarian
+SYNTHETIC,LF067,G0290,goat,2026-10-19,parasitic,recovered,no,2026-10-20,agrovet
+SYNTHETIC,LF069,G0302,goat,2026-10-22,other,recovered,yes,2026-10-28,agrovet
+SYNTHETIC,LF070,G0307,goat,2026-10-21,parasitic,recovered,no,,no advice sought
+SYNTHETIC,LF070,G0309,goat,2026-08-26,parasitic,recovered,no,,no advice sought
+SYNTHETIC,LF074,G0316,goat,2026-09-25,respiratory,recovered,yes,2026-09-27,veterinarian
+SYNTHETIC,LF076,G0323,goat,2026-08-08,hoof,recovered,no,2026-08-13,veterinarian
+SYNTHETIC,LF076,G0325,goat,2026-08-01,respiratory,recovered,no,2026-08-04,livestock technician
+SYNTHETIC,LF078,G0330,goat,2026-10-07,respiratory,recovered,no,2026-10-11,agrovet
+SYNTHETIC,LF079,G0332,goat,2026-09-10,parasitic,recovered,no,,no advice sought
+SYNTHETIC,LF079,G0333,goat,2026-10-08,other,recovered,no,2026-10-16,agrovet
+SYNTHETIC,LF079,G0335,goat,2026-09-24,respiratory,still ill,no,2026-10-01,livestock technician

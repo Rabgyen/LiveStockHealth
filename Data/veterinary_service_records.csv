@@ -1,0 +1,154 @@
+data_status,farmer_id,animal_id,date_advice_sought,provider,cost_category,amount_npr,referral_outcome
+SYNTHETIC,LF002,G0001,2026-09-09,veterinarian,visit,550,referred to vet centre
+SYNTHETIC,LF002,G0001,2026-09-09,veterinarian,medicine,480,treated on farm
+SYNTHETIC,LF002,G0001,2026-09-09,veterinarian,transport,150,no referral
+SYNTHETIC,LF002,G0005,2026-10-18,livestock technician,visit,330,treated on farm
+SYNTHETIC,LF002,G0005,2026-10-18,livestock technician,medicine,1280,referred to vet centre
+SYNTHETIC,LF002,G0005,2026-10-18,livestock technician,transport,450,no referral
+SYNTHETIC,LF003,G0009,2026-09-26,veterinarian,visit,570,treated on farm
+SYNTHETIC,LF003,G0009,2026-09-26,veterinarian,medicine,530,no referral
+SYNTHETIC,LF003,G0009,2026-09-26,veterinarian,transport,290,no referral
+SYNTHETIC,LF004,G0011,2026-09-13,livestock technician,visit,520,no referral
+SYNTHETIC,LF004,G0011,2026-09-13,livestock technician,medicine,1220,treated on farm
+SYNTHETIC,LF004,G0011,2026-09-13,livestock technician,transport,300,no referral
+SYNTHETIC,LF009,G0030,2026-09-02,livestock technician,visit,600,treated on farm
+SYNTHETIC,LF009,G0030,2026-09-02,livestock technician,medicine,730,referred to vet centre
+SYNTHETIC,LF009,G0030,2026-09-02,livestock technician,transport,120,no referral
+SYNTHETIC,LF009,G0031,2026-09-27,livestock technician,visit,460,no referral
+SYNTHETIC,LF009,G0031,2026-09-27,livestock technician,medicine,520,treated on farm
+SYNTHETIC,LF009,G0031,2026-09-27,livestock technician,transport,180,treated on farm
+SYNTHETIC,LF010,G0034,2026-10-27,livestock technician,visit,1370,referred to vet centre
+SYNTHETIC,LF010,G0034,2026-10-27,livestock technician,medicine,560,no referral
+SYNTHETIC,LF010,G0034,2026-10-27,livestock technician,transport,240,referred to vet centre
+SYNTHETIC,LF011,G0036,2026-08-09,veterinarian,visit,460,no referral
+SYNTHETIC,LF011,G0036,2026-08-09,veterinarian,medicine,1240,treated on farm
+SYNTHETIC,LF011,G0036,2026-08-09,veterinarian,transport,160,no referral
+SYNTHETIC,LF011,G0038,2026-08-20,agrovet,visit,320,referred to vet centre
+SYNTHETIC,LF011,G0038,2026-08-20,agrovet,medicine,550,no referral
+SYNTHETIC,LF011,G0038,2026-08-20,agrovet,transport,270,treated on farm
+SYNTHETIC,LF015,G0050,2026-08-01,veterinarian,visit,1010,referred to vet centre
+SYNTHETIC,LF015,G0050,2026-08-01,veterinarian,medicine,310,treated on farm
+SYNTHETIC,LF015,G0050,2026-08-01,veterinarian,transport,250,no referral
+SYNTHETIC,LF018,G0058,2026-09-09,livestock technician,visit,460,referred to vet centre
+SYNTHETIC,LF018,G0058,2026-09-09,livestock technician,medicine,850,treated on farm
+SYNTHETIC,LF018,G0058,2026-09-09,livestock technician,transport,130,referred to vet centre
+SYNTHETIC,LF018,G0059,2026-09-11,agrovet,visit,620,treated on farm
+SYNTHETIC,LF018,G0059,2026-09-11,agrovet,medicine,460,treated on farm
+SYNTHETIC,LF018,G0059,2026-09-11,agrovet,transport,790,treated on farm
+SYNTHETIC,LF018,G0060,2026-09-12,agrovet,visit,210,referred to vet centre
+SYNTHETIC,LF018,G0060,2026-09-12,agrovet,medicine,2030,no referral
+SYNTHETIC,LF018,G0060,2026-09-12,agrovet,transport,150,no referral
+SYNTHETIC,LF018,G0064,2026-10-30,veterinarian,visit,800,referred to vet centre
+SYNTHETIC,LF018,G0064,2026-10-30,veterinarian,medicine,630,treated on farm
+SYNTHETIC,LF018,G0064,2026-10-30,veterinarian,transport,250,no referral
+SYNTHETIC,LF019,G0066,2026-09-18,livestock technician,visit,180,referred to vet centre
+SYNTHETIC,LF019,G0066,2026-09-18,livestock technician,medicine,670,treated on farm
+SYNTHETIC,LF019,G0066,2026-09-18,livestock technician,transport,440,treated on farm
+SYNTHETIC,LF022,G0084,2026-09-16,livestock technician,visit,360,referred to vet centre
+SYNTHETIC,LF022,G0084,2026-09-16,livestock technician,medicine,540,no referral
+SYNTHETIC,LF022,G0084,2026-09-16,livestock technician,transport,370,referred to vet centre
+SYNTHETIC,LF024,G0095,2026-09-23,veterinarian,visit,230,referred to vet centre
+SYNTHETIC,LF024,G0095,2026-09-23,veterinarian,medicine,1090,referred to vet centre
+SYNTHETIC,LF024,G0095,2026-09-23,veterinarian,transport,480,treated on farm
+SYNTHETIC,LF025,G0101,2026-10-17,veterinarian,visit,180,referred to vet centre
+SYNTHETIC,LF025,G0101,2026-10-17,veterinarian,medicine,790,no referral
+SYNTHETIC,LF025,G0101,2026-10-17,veterinarian,transport,510,treated on farm
+SYNTHETIC,LF026,G0113,2026-09-27,agrovet,visit,400,no referral
+SYNTHETIC,LF026,G0113,2026-09-27,agrovet,medicine,470,treated on farm
+SYNTHETIC,LF026,G0113,2026-09-27,agrovet,transport,100,referred to vet centre
+SYNTHETIC,LF030,G0120,2026-08-27,agrovet,visit,600,no referral
+SYNTHETIC,LF030,G0120,2026-08-27,agrovet,medicine,1520,treated on farm
+SYNTHETIC,LF030,G0120,2026-08-27,agrovet,transport,300,referred to vet centre
+SYNTHETIC,LF030,G0121,2026-09-16,veterinarian,visit,550,referred to vet centre
+SYNTHETIC,LF030,G0121,2026-09-16,veterinarian,medicine,390,no referral
+SYNTHETIC,LF030,G0121,2026-09-16,veterinarian,transport,740,treated on farm
+SYNTHETIC,LF031,G0125,2026-09-09,agrovet,visit,840,treated on farm
+SYNTHETIC,LF031,G0125,2026-09-09,agrovet,medicine,830,no referral
+SYNTHETIC,LF031,G0125,2026-09-09,agrovet,transport,160,treated on farm
+SYNTHETIC,LF031,G0128,2026-08-16,veterinarian,visit,530,treated on farm
+SYNTHETIC,LF031,G0128,2026-08-16,veterinarian,medicine,540,referred to vet centre
+SYNTHETIC,LF031,G0128,2026-08-16,veterinarian,transport,760,referred to vet centre
+SYNTHETIC,LF032,G0130,2026-09-06,veterinarian,visit,380,no referral
+SYNTHETIC,LF032,G0130,2026-09-06,veterinarian,medicine,590,no referral
+SYNTHETIC,LF032,G0130,2026-09-06,veterinarian,transport,180,referred to vet centre
+SYNTHETIC,LF033,G0142,2026-09-23,veterinarian,visit,180,no referral
+SYNTHETIC,LF033,G0142,2026-09-23,veterinarian,medicine,730,no referral
+SYNTHETIC,LF033,G0142,2026-09-23,veterinarian,transport,390,no referral
+SYNTHETIC,LF035,G0156,2026-09-30,veterinarian,visit,410,referred to vet centre
+SYNTHETIC,LF035,G0156,2026-09-30,veterinarian,medicine,560,treated on farm
+SYNTHETIC,LF035,G0156,2026-09-30,veterinarian,transport,310,no referral
+SYNTHETIC,LF036,G0162,2026-10-08,agrovet,visit,360,no referral
+SYNTHETIC,LF036,G0162,2026-10-08,agrovet,medicine,1090,no referral
+SYNTHETIC,LF036,G0162,2026-10-08,agrovet,transport,250,treated on farm
+SYNTHETIC,LF037,G0165,2026-11-05,veterinarian,visit,450,no referral
+SYNTHETIC,LF037,G0165,2026-11-05,veterinarian,medicine,580,no referral
+SYNTHETIC,LF037,G0165,2026-11-05,veterinarian,transport,320,referred to vet centre
+SYNTHETIC,LF041,G0183,2026-10-24,agrovet,visit,170,no referral
+SYNTHETIC,LF041,G0183,2026-10-24,agrovet,medicine,1400,treated on farm
+SYNTHETIC,LF041,G0183,2026-10-24,agrovet,transport,320,no referral
+SYNTHETIC,LF041,G0184,2026-08-31,agrovet,visit,760,treated on farm
+SYNTHETIC,LF041,G0184,2026-08-31,agrovet,medicine,560,no referral
+SYNTHETIC,LF041,G0184,2026-08-31,agrovet,transport,240,treated on farm
+SYNTHETIC,LF043,G0191,2026-08-17,livestock technician,visit,210,no referral
+SYNTHETIC,LF043,G0191,2026-08-17,livestock technician,medicine,1080,no referral
+SYNTHETIC,LF043,G0191,2026-08-17,livestock technician,transport,570,treated on farm
+SYNTHETIC,LF044,G0195,2026-10-21,agrovet,visit,480,treated on farm
+SYNTHETIC,LF044,G0195,2026-10-21,agrovet,medicine,1070,treated on farm
+SYNTHETIC,LF044,G0195,2026-10-21,agrovet,transport,760,treated on farm
+SYNTHETIC,LF045,G0205,2026-09-09,veterinarian,visit,180,no referral
+SYNTHETIC,LF045,G0205,2026-09-09,veterinarian,medicine,5580,no referral
+SYNTHETIC,LF045,G0205,2026-09-09,veterinarian,transport,180,referred to vet centre
+SYNTHETIC,LF047,G0208,2026-08-24,veterinarian,visit,660,no referral
+SYNTHETIC,LF047,G0208,2026-08-24,veterinarian,medicine,740,treated on farm
+SYNTHETIC,LF047,G0208,2026-08-24,veterinarian,transport,100,referred to vet centre
+SYNTHETIC,LF050,G0225,2026-11-12,agrovet,visit,840,referred to vet centre
+SYNTHETIC,LF050,G0225,2026-11-12,agrovet,medicine,1000,referred to vet centre
+SYNTHETIC,LF050,G0225,2026-11-12,agrovet,transport,230,no referral
+SYNTHETIC,LF051,G0228,2026-09-28,livestock technician,visit,660,referred to vet centre
+SYNTHETIC,LF051,G0228,2026-09-28,livestock technician,medicine,750,treated on farm
+SYNTHETIC,LF051,G0228,2026-09-28,livestock technician,transport,190,treated on farm
+SYNTHETIC,LF052,G0235,2026-10-13,livestock technician,visit,270,treated on farm
+SYNTHETIC,LF052,G0235,2026-10-13,livestock technician,medicine,550,treated on farm
+SYNTHETIC,LF052,G0235,2026-10-13,livestock technician,transport,150,treated on farm
+SYNTHETIC,LF053,G0241,2026-08-25,livestock technician,visit,200,no referral
+SYNTHETIC,LF053,G0241,2026-08-25,livestock technician,medicine,1830,referred to vet centre
+SYNTHETIC,LF053,G0241,2026-08-25,livestock technician,transport,280,referred to vet centre
+SYNTHETIC,LF054,G0250,2026-10-09,veterinarian,visit,790,no referral
+SYNTHETIC,LF054,G0250,2026-10-09,veterinarian,medicine,620,referred to vet centre
+SYNTHETIC,LF054,G0250,2026-10-09,veterinarian,transport,850,no referral
+SYNTHETIC,LF055,G0254,2026-10-13,veterinarian,visit,140,treated on farm
+SYNTHETIC,LF055,G0254,2026-10-13,veterinarian,medicine,660,referred to vet centre
+SYNTHETIC,LF055,G0254,2026-10-13,veterinarian,transport,120,referred to vet centre
+SYNTHETIC,LF057,G0260,2026-10-20,livestock technician,visit,900,no referral
+SYNTHETIC,LF057,G0260,2026-10-20,livestock technician,medicine,330,treated on farm
+SYNTHETIC,LF057,G0260,2026-10-20,livestock technician,transport,220,no referral
+SYNTHETIC,LF062,G0280,2026-09-07,agrovet,visit,730,referred to vet centre
+SYNTHETIC,LF062,G0280,2026-09-07,agrovet,medicine,540,treated on farm
+SYNTHETIC,LF062,G0280,2026-09-07,agrovet,transport,530,referred to vet centre
+SYNTHETIC,LF066,G0284,2026-08-06,veterinarian,visit,520,no referral
+SYNTHETIC,LF066,G0284,2026-08-06,veterinarian,medicine,910,no referral
+SYNTHETIC,LF066,G0284,2026-08-06,veterinarian,transport,140,referred to vet centre
+SYNTHETIC,LF067,G0290,2026-10-20,agrovet,visit,770,no referral
+SYNTHETIC,LF067,G0290,2026-10-20,agrovet,medicine,750,referred to vet centre
+SYNTHETIC,LF067,G0290,2026-10-20,agrovet,transport,120,referred to vet centre
+SYNTHETIC,LF069,G0302,2026-10-28,agrovet,visit,240,no referral
+SYNTHETIC,LF069,G0302,2026-10-28,agrovet,medicine,650,referred to vet centre
+SYNTHETIC,LF069,G0302,2026-10-28,agrovet,transport,200,treated on farm
+SYNTHETIC,LF074,G0316,2026-09-27,veterinarian,visit,870,no referral
+SYNTHETIC,LF074,G0316,2026-09-27,veterinarian,medicine,1680,no referral
+SYNTHETIC,LF074,G0316,2026-09-27,veterinarian,transport,200,no referral
+SYNTHETIC,LF076,G0323,2026-08-13,veterinarian,visit,480,referred to vet centre
+SYNTHETIC,LF076,G0323,2026-08-13,veterinarian,medicine,570,no referral
+SYNTHETIC,LF076,G0323,2026-08-13,veterinarian,transport,560,no referral
+SYNTHETIC,LF076,G0325,2026-08-04,livestock technician,visit,850,treated on farm
+SYNTHETIC,LF076,G0325,2026-08-04,livestock technician,medicine,520,treated on farm
+SYNTHETIC,LF076,G0325,2026-08-04,livestock technician,transport,310,treated on farm
+SYNTHETIC,LF078,G0330,2026-10-11,agrovet,visit,730,referred to vet centre
+SYNTHETIC,LF078,G0330,2026-10-11,agrovet,medicine,1750,treated on farm
+SYNTHETIC,LF078,G0330,2026-10-11,agrovet,transport,140,referred to vet centre
+SYNTHETIC,LF079,G0333,2026-10-16,agrovet,visit,370,no referral
+SYNTHETIC,LF079,G0333,2026-10-16,agrovet,medicine,1000,referred to vet centre
+SYNTHETIC,LF079,G0333,2026-10-16,agrovet,transport,340,treated on farm
+SYNTHETIC,LF079,G0335,2026-10-01,livestock technician,visit,240,referred to vet centre
+SYNTHETIC,LF079,G0335,2026-10-01,livestock technician,medicine,640,referred to vet centre
+SYNTHETIC,LF079,G0335,2026-10-01,livestock technician,transport,550,referred to vet centre

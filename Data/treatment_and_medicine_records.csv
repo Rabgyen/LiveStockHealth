@@ -1,0 +1,52 @@
+data_status,farmer_id,animal_id,date,medicine_record,given_under_veterinary_direction,withdrawal_information
+SYNTHETIC,LF002,G0001,2026-09-09,name not recorded,yes,not recorded
+SYNTHETIC,LF002,G0005,2026-10-18,recorded,yes,not recorded
+SYNTHETIC,LF003,G0009,2026-09-26,recorded,no,not recorded
+SYNTHETIC,LF004,G0011,2026-09-13,recorded,yes,not recorded
+SYNTHETIC,LF009,G0030,2026-09-02,name not recorded,unknown,not recorded
+SYNTHETIC,LF009,G0031,2026-09-27,name not recorded,yes,recorded
+SYNTHETIC,LF010,G0034,2026-10-27,recorded,unknown,not recorded
+SYNTHETIC,LF011,G0036,2026-08-09,name not recorded,yes,not recorded
+SYNTHETIC,LF011,G0038,2026-08-20,name not recorded,no,not recorded
+SYNTHETIC,LF015,G0050,2026-08-01,name not recorded,unknown,not recorded
+SYNTHETIC,LF018,G0058,2026-09-09,name not recorded,yes,not recorded
+SYNTHETIC,LF018,G0059,2026-09-11,name not recorded,unknown,not recorded
+SYNTHETIC,LF018,G0060,2026-09-12,name not recorded,yes,not recorded
+SYNTHETIC,LF018,G0064,2026-10-30,name not recorded,no,not recorded
+SYNTHETIC,LF019,G0066,2026-09-18,name not recorded,yes,not recorded
+SYNTHETIC,LF022,G0084,2026-09-16,recorded,no,recorded
+SYNTHETIC,LF024,G0095,2026-09-23,name not recorded,yes,not recorded
+SYNTHETIC,LF025,G0101,2026-10-17,recorded,no,not recorded
+SYNTHETIC,LF026,G0113,2026-09-27,recorded,no,not recorded
+SYNTHETIC,LF030,G0120,2026-08-27,name not recorded,yes,not recorded
+SYNTHETIC,LF030,G0121,2026-09-16,name not recorded,no,not recorded
+SYNTHETIC,LF031,G0125,2026-09-09,name not recorded,yes,not recorded
+SYNTHETIC,LF031,G0128,2026-08-16,name not recorded,no,not recorded
+SYNTHETIC,LF032,G0130,2026-09-06,name not recorded,yes,recorded
+SYNTHETIC,LF033,G0142,2026-09-23,name not recorded,yes,not recorded
+SYNTHETIC,LF035,G0156,2026-09-30,name not recorded,yes,recorded
+SYNTHETIC,LF036,G0162,2026-10-08,name not recorded,no,not recorded
+SYNTHETIC,LF037,G0165,2026-11-05,name not recorded,yes,not recorded
+SYNTHETIC,LF041,G0183,2026-10-24,recorded,unknown,not recorded
+SYNTHETIC,LF041,G0184,2026-08-31,name not recorded,no,recorded
+SYNTHETIC,LF043,G0191,2026-08-17,recorded,yes,not recorded
+SYNTHETIC,LF044,G0195,2026-10-21,name not recorded,yes,not recorded
+SYNTHETIC,LF045,G0205,2026-09-09,recorded,yes,not recorded
+SYNTHETIC,LF047,G0208,2026-08-24,recorded,yes,recorded
+SYNTHETIC,LF050,G0225,2026-11-12,name not recorded,unknown,not recorded
+SYNTHETIC,LF051,G0228,2026-09-28,name not recorded,no,not recorded
+SYNTHETIC,LF052,G0235,2026-10-13,name not recorded,yes,recorded
+SYNTHETIC,LF053,G0241,2026-08-25,name not recorded,yes,not recorded
+SYNTHETIC,LF054,G0250,2026-10-09,recorded,yes,not recorded
+SYNTHETIC,LF055,G0254,2026-10-13,recorded,no,recorded
+SYNTHETIC,LF057,G0260,2026-10-20,recorded,unknown,not recorded
+SYNTHETIC,LF062,G0280,2026-09-07,name not recorded,yes,not recorded
+SYNTHETIC,LF066,G0284,2026-08-06,recorded,no,not recorded
+SYNTHETIC,LF067,G0290,2026-10-20,name not recorded,no,recorded
+SYNTHETIC,LF069,G0302,2026-10-28,name not recorded,unknown,not recorded
+SYNTHETIC,LF074,G0316,2026-09-27,recorded,yes,not recorded
+SYNTHETIC,LF076,G0323,2026-08-13,name not recorded,yes,recorded
+SYNTHETIC,LF076,G0325,2026-08-04,name not recorded,yes,not recorded
+SYNTHETIC,LF078,G0330,2026-10-11,name not recorded,unknown,not recorded
+SYNTHETIC,LF079,G0333,2026-10-16,recorded,yes,not recorded
+SYNTHETIC,LF079,G0335,2026-10-01,name not recorded,yes,not recorded

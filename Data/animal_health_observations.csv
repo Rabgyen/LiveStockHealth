@@ -1,0 +1,337 @@
+data_status,farmer_id,animal_id,species,observation_date,observed_signs,observer
+SYNTHETIC,LF002,G0001,goat,2026-11-05,diarrhoea; reduced appetite,student with checklist
+SYNTHETIC,LF002,G0002,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF002,G0003,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF002,G0004,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF002,G0005,goat,2026-11-05,lameness; reduced appetite,student with checklist
+SYNTHETIC,LF003,G0006,goat,2026-11-05,nasal discharge,student with checklist
+SYNTHETIC,LF003,G0007,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF003,G0008,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF003,G0009,goat,2026-11-05,coughing; reduced appetite,student with checklist
+SYNTHETIC,LF004,G0010,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF004,G0011,goat,2026-11-05,coughing; inactivity,student with checklist
+SYNTHETIC,LF004,G0012,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF004,G0013,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF004,G0014,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF006,G0015,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF006,G0016,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF006,G0017,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF006,G0018,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF006,G0019,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF006,G0020,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF007,G0021,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF007,G0022,goat,2026-11-05,lameness,student with checklist
+SYNTHETIC,LF007,G0023,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF007,G0024,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF007,G0025,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF007,G0026,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF007,G0027,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF009,G0028,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF009,G0029,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF009,G0030,goat,2026-11-05,diarrhoea; inactivity,student with checklist
+SYNTHETIC,LF009,G0031,goat,2026-11-05,coughing; lameness,student with checklist
+SYNTHETIC,LF010,G0032,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF010,G0033,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF010,G0034,goat,2026-11-05,reduced appetite; diarrhoea,student with checklist
+SYNTHETIC,LF010,G0035,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF011,G0036,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF011,G0037,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF011,G0038,goat,2026-11-05,coughing; diarrhoea,student with checklist
+SYNTHETIC,LF011,G0039,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF011,G0040,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF013,G0041,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF013,G0042,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF013,G0043,goat,2026-11-05,inactivity,student with checklist
+SYNTHETIC,LF013,G0044,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF014,G0045,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF014,G0046,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF014,G0047,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF014,G0048,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF014,G0049,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0050,goat,2026-11-05,lameness; reduced appetite,student with checklist
+SYNTHETIC,LF015,G0051,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0052,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0053,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0054,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0055,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0056,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF015,G0057,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF018,G0058,goat,2026-11-05,reduced appetite; inactivity,student with checklist
+SYNTHETIC,LF018,G0059,goat,2026-11-05,lameness,student with checklist
+SYNTHETIC,LF018,G0060,goat,2026-11-05,inactivity; lameness,student with checklist
+SYNTHETIC,LF018,G0061,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF018,G0062,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF018,G0063,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF018,G0064,goat,2026-11-05,lameness,student with checklist
+SYNTHETIC,LF018,G0065,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF019,G0066,goat,2026-11-05,inactivity; reduced appetite,student with checklist
+SYNTHETIC,LF019,G0067,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF019,G0068,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF019,G0069,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF019,G0070,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF020,G0071,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF020,G0072,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF020,G0073,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF020,G0074,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF020,G0075,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF020,G0076,goat,2026-11-05,nasal discharge,student with checklist
+SYNTHETIC,LF020,G0077,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF022,G0078,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF022,G0079,goat,2026-11-05,diarrhoea; reduced appetite,student with checklist
+SYNTHETIC,LF022,G0080,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF022,G0081,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF022,G0082,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF022,G0083,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF022,G0084,goat,2026-11-05,nasal discharge; diarrhoea,student with checklist
+SYNTHETIC,LF023,G0085,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF023,G0086,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF023,G0087,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF023,G0088,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0089,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0090,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0091,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0092,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0093,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0094,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF024,G0095,goat,2026-11-05,reduced appetite; lameness,student with checklist
+SYNTHETIC,LF024,G0096,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF025,G0097,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF025,G0098,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF025,G0099,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF025,G0100,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF025,G0101,goat,2026-11-05,nasal discharge; coughing,student with checklist
+SYNTHETIC,LF025,G0102,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF025,G0103,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0104,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0105,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0106,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0107,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0108,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0109,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0110,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0111,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0112,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF026,G0113,goat,2026-11-05,coughing; nasal discharge,student with checklist
+SYNTHETIC,LF026,G0114,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF028,G0115,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF028,G0116,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF028,G0117,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF028,G0118,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF028,G0119,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF030,G0120,goat,2026-11-05,reduced appetite,student with checklist
+SYNTHETIC,LF030,G0121,goat,2026-11-05,reduced appetite,student with checklist
+SYNTHETIC,LF030,G0122,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF031,G0123,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF031,G0124,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF031,G0125,goat,2026-11-05,diarrhoea; nasal discharge,student with checklist
+SYNTHETIC,LF031,G0126,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF031,G0127,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF031,G0128,goat,2026-11-05,coughing; inactivity,student with checklist
+SYNTHETIC,LF032,G0129,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0130,goat,2026-11-05,reduced appetite; coughing,student with checklist
+SYNTHETIC,LF032,G0131,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0132,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0133,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0134,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0135,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0136,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF032,G0137,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF033,G0138,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF033,G0139,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF033,G0140,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF033,G0141,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF033,G0142,goat,2026-11-05,reduced appetite; coughing,student with checklist
+SYNTHETIC,LF033,G0143,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0144,goat,2026-11-05,lameness; reduced appetite,student with checklist
+SYNTHETIC,LF034,G0145,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0146,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0147,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0148,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0149,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0150,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF034,G0151,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF035,G0152,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF035,G0153,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF035,G0154,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF035,G0155,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF035,G0156,goat,2026-11-05,inactivity,student with checklist
+SYNTHETIC,LF035,G0157,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF035,G0158,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF036,G0159,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF036,G0160,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF036,G0161,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF036,G0162,goat,2026-11-05,nasal discharge,student with checklist
+SYNTHETIC,LF036,G0163,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF037,G0164,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF037,G0165,goat,2026-11-05,reduced appetite; coughing,student with checklist
+SYNTHETIC,LF037,G0166,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF037,G0167,goat,2026-11-05,lameness,student with checklist
+SYNTHETIC,LF037,G0168,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF037,G0169,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF037,G0170,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF037,G0171,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF038,G0172,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF038,G0173,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF038,G0174,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF038,G0175,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF038,G0176,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF039,G0177,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF039,G0178,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF039,G0179,goat,2026-11-05,diarrhoea; lameness,student with checklist
+SYNTHETIC,LF039,G0180,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF039,G0181,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF041,G0182,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF041,G0183,goat,2026-11-05,inactivity; reduced appetite,student with checklist
+SYNTHETIC,LF041,G0184,goat,2026-11-05,reduced appetite,student with checklist
+SYNTHETIC,LF041,G0185,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF041,G0186,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF043,G0187,goat,2026-11-05,reduced appetite,student with checklist
+SYNTHETIC,LF043,G0188,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF043,G0189,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF043,G0190,goat,2026-11-05,lameness; coughing,student with checklist
+SYNTHETIC,LF043,G0191,goat,2026-11-05,reduced appetite; lameness,student with checklist
+SYNTHETIC,LF043,G0192,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF043,G0193,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF044,G0194,goat,2026-11-05,reduced appetite,student with checklist
+SYNTHETIC,LF044,G0195,goat,2026-11-05,nasal discharge,student with checklist
+SYNTHETIC,LF044,G0196,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF044,G0197,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF044,G0198,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0199,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0200,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0201,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0202,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0203,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0204,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF045,G0205,goat,2026-11-05,reduced appetite,student with checklist
+SYNTHETIC,LF045,G0206,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF047,G0207,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF047,G0208,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF047,G0209,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF048,G0210,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF048,G0211,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF048,G0212,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF048,G0213,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF049,G0214,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF049,G0215,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF049,G0216,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF049,G0217,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF049,G0218,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0219,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0220,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0221,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0222,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0223,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0224,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0225,goat,2026-11-05,diarrhoea; coughing,student with checklist
+SYNTHETIC,LF050,G0226,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF050,G0227,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF051,G0228,goat,2026-11-05,inactivity,student with checklist
+SYNTHETIC,LF051,G0229,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF051,G0230,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF051,G0231,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF051,G0232,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF051,G0233,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF052,G0234,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF052,G0235,goat,2026-11-05,coughing; diarrhoea,student with checklist
+SYNTHETIC,LF052,G0236,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF052,G0237,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF053,G0238,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF053,G0239,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF053,G0240,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF053,G0241,goat,2026-11-05,inactivity; coughing,student with checklist
+SYNTHETIC,LF053,G0242,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF053,G0243,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0244,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0245,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0246,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0247,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0248,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0249,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF054,G0250,goat,2026-11-05,coughing; nasal discharge,student with checklist
+SYNTHETIC,LF055,G0251,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF055,G0252,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF055,G0253,goat,2026-11-05,reduced appetite; lameness,student with checklist
+SYNTHETIC,LF055,G0254,goat,2026-11-05,coughing; diarrhoea,student with checklist
+SYNTHETIC,LF056,G0255,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF056,G0256,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF056,G0257,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF056,G0258,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF056,G0259,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF057,G0260,goat,2026-11-05,inactivity; coughing,student with checklist
+SYNTHETIC,LF057,G0261,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF057,G0262,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF057,G0263,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF057,G0264,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF057,G0265,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF058,G0266,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF058,G0267,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF058,G0268,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF059,G0269,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF059,G0270,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF059,G0271,goat,2026-11-05,inactivity; lameness,student with checklist
+SYNTHETIC,LF059,G0272,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF059,G0273,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF061,G0274,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF061,G0275,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF061,G0276,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF061,G0277,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF061,G0278,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF062,G0279,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF062,G0280,goat,2026-11-05,inactivity,student with checklist
+SYNTHETIC,LF062,G0281,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF062,G0282,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF062,G0283,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF066,G0284,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF066,G0285,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF066,G0286,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF066,G0287,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF067,G0288,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF067,G0289,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF067,G0290,goat,2026-11-05,inactivity; reduced appetite,student with checklist
+SYNTHETIC,LF067,G0291,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF067,G0292,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF067,G0293,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF067,G0294,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0295,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0296,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0297,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0298,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0299,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0300,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0301,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF069,G0302,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF070,G0303,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF070,G0304,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF070,G0305,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF070,G0306,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF070,G0307,goat,2026-11-05,reduced appetite; coughing,student with checklist
+SYNTHETIC,LF070,G0308,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF070,G0309,goat,2026-11-05,diarrhoea,student with checklist
+SYNTHETIC,LF070,G0310,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF074,G0311,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF074,G0312,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF074,G0313,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF074,G0314,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF074,G0315,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF074,G0316,goat,2026-11-05,reduced appetite; lameness,student with checklist
+SYNTHETIC,LF074,G0317,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF075,G0318,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF075,G0319,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF075,G0320,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF075,G0321,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF076,G0322,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF076,G0323,goat,2026-11-05,lameness; coughing,student with checklist
+SYNTHETIC,LF076,G0324,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF076,G0325,goat,2026-11-05,coughing; reduced appetite,student with checklist
+SYNTHETIC,LF078,G0326,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF078,G0327,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF078,G0328,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF078,G0329,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF078,G0330,goat,2026-11-05,inactivity,student with checklist
+SYNTHETIC,LF079,G0331,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF079,G0332,goat,2026-11-05,coughing; diarrhoea,student with checklist
+SYNTHETIC,LF079,G0333,goat,2026-11-05,nasal discharge,student with checklist
+SYNTHETIC,LF079,G0334,goat,2026-11-05,none observed,student with checklist
+SYNTHETIC,LF079,G0335,goat,2026-11-05,nasal discharge; reduced appetite,student with checklist
+SYNTHETIC,LF079,G0336,goat,2026-11-05,none observed,student with checklist

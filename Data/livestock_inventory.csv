@@ -1,0 +1,174 @@
+data_status,farmer_id,species,animal_count,age_group,production_purpose
+SYNTHETIC,LF001,chicken,22,mixed,eggs and meat
+SYNTHETIC,LF002,cattle,3,mixed,milk
+SYNTHETIC,LF002,goat,5,adult,meat
+SYNTHETIC,LF002,chicken,23,young,eggs and meat
+SYNTHETIC,LF003,goat,4,mixed,meat
+SYNTHETIC,LF004,buffalo,1,adult,milk
+SYNTHETIC,LF004,goat,5,adult,meat
+SYNTHETIC,LF005,buffalo,1,young,milk
+SYNTHETIC,LF005,chicken,24,adult,eggs and meat
+SYNTHETIC,LF006,cattle,5,mixed,milk
+SYNTHETIC,LF006,buffalo,2,adult,milk
+SYNTHETIC,LF006,goat,6,young,meat
+SYNTHETIC,LF007,cattle,1,young,milk
+SYNTHETIC,LF007,buffalo,1,mixed,milk
+SYNTHETIC,LF007,goat,7,adult,meat
+SYNTHETIC,LF007,chicken,32,adult,eggs and meat
+SYNTHETIC,LF008,cattle,1,mixed,milk
+SYNTHETIC,LF008,chicken,19,young,eggs and meat
+SYNTHETIC,LF009,goat,4,mixed,meat
+SYNTHETIC,LF010,buffalo,3,mixed,milk
+SYNTHETIC,LF010,goat,4,mixed,meat
+SYNTHETIC,LF010,chicken,32,mixed,eggs and meat
+SYNTHETIC,LF011,cattle,5,adult,milk
+SYNTHETIC,LF011,buffalo,2,young,milk
+SYNTHETIC,LF011,goat,5,adult,meat
+SYNTHETIC,LF011,chicken,27,adult,eggs and meat
+SYNTHETIC,LF012,cattle,3,mixed,milk
+SYNTHETIC,LF012,chicken,24,adult,eggs and meat
+SYNTHETIC,LF013,cattle,1,adult,milk
+SYNTHETIC,LF013,goat,4,mixed,meat
+SYNTHETIC,LF013,chicken,26,adult,eggs and meat
+SYNTHETIC,LF014,goat,5,mixed,meat
+SYNTHETIC,LF014,chicken,25,adult,eggs and meat
+SYNTHETIC,LF015,cattle,2,adult,milk
+SYNTHETIC,LF015,goat,8,young,meat
+SYNTHETIC,LF016,cattle,3,adult,milk
+SYNTHETIC,LF016,chicken,32,adult,eggs and meat
+SYNTHETIC,LF017,buffalo,2,mixed,milk
+SYNTHETIC,LF017,chicken,21,mixed,eggs and meat
+SYNTHETIC,LF018,cattle,2,young,milk
+SYNTHETIC,LF018,buffalo,1,mixed,milk
+SYNTHETIC,LF018,goat,8,mixed,meat
+SYNTHETIC,LF018,chicken,27,young,eggs and meat
+SYNTHETIC,LF019,cattle,3,adult,milk
+SYNTHETIC,LF019,buffalo,1,young,milk
+SYNTHETIC,LF019,goat,5,young,meat
+SYNTHETIC,LF020,cattle,3,mixed,milk
+SYNTHETIC,LF020,goat,7,young,meat
+SYNTHETIC,LF021,chicken,19,mixed,eggs and meat
+SYNTHETIC,LF022,goat,7,adult,meat
+SYNTHETIC,LF022,chicken,27,adult,eggs and meat
+SYNTHETIC,LF023,buffalo,2,mixed,milk
+SYNTHETIC,LF023,goat,4,mixed,meat
+SYNTHETIC,LF023,chicken,19,young,eggs and meat
+SYNTHETIC,LF024,cattle,3,young,milk
+SYNTHETIC,LF024,buffalo,4,young,milk
+SYNTHETIC,LF024,goat,8,mixed,meat
+SYNTHETIC,LF025,goat,7,adult,meat
+SYNTHETIC,LF025,chicken,24,young,eggs and meat
+SYNTHETIC,LF026,cattle,3,young,milk
+SYNTHETIC,LF026,goat,11,young,meat
+SYNTHETIC,LF026,chicken,34,adult,eggs and meat
+SYNTHETIC,LF027,chicken,17,adult,eggs and meat
+SYNTHETIC,LF028,cattle,1,mixed,milk
+SYNTHETIC,LF028,goat,5,young,meat
+SYNTHETIC,LF030,cattle,3,adult,milk
+SYNTHETIC,LF030,buffalo,4,adult,milk
+SYNTHETIC,LF030,goat,3,adult,meat
+SYNTHETIC,LF030,chicken,22,young,eggs and meat
+SYNTHETIC,LF031,cattle,2,adult,milk
+SYNTHETIC,LF031,buffalo,2,mixed,milk
+SYNTHETIC,LF031,goat,6,adult,meat
+SYNTHETIC,LF032,cattle,2,young,milk
+SYNTHETIC,LF032,goat,9,adult,meat
+SYNTHETIC,LF033,cattle,3,mixed,milk
+SYNTHETIC,LF033,buffalo,3,young,milk
+SYNTHETIC,LF033,goat,6,young,meat
+SYNTHETIC,LF034,cattle,3,adult,milk
+SYNTHETIC,LF034,buffalo,3,mixed,milk
+SYNTHETIC,LF034,goat,8,young,meat
+SYNTHETIC,LF035,cattle,3,young,milk
+SYNTHETIC,LF035,goat,7,young,meat
+SYNTHETIC,LF036,cattle,2,young,milk
+SYNTHETIC,LF036,goat,5,young,meat
+SYNTHETIC,LF037,goat,8,young,meat
+SYNTHETIC,LF037,chicken,23,adult,eggs and meat
+SYNTHETIC,LF038,buffalo,3,young,milk
+SYNTHETIC,LF038,goat,5,mixed,meat
+SYNTHETIC,LF039,cattle,4,young,milk
+SYNTHETIC,LF039,goat,5,mixed,meat
+SYNTHETIC,LF040,buffalo,2,young,milk
+SYNTHETIC,LF041,cattle,5,young,milk
+SYNTHETIC,LF041,buffalo,4,mixed,milk
+SYNTHETIC,LF041,goat,5,mixed,meat
+SYNTHETIC,LF041,chicken,25,mixed,eggs and meat
+SYNTHETIC,LF042,buffalo,1,adult,milk
+SYNTHETIC,LF043,cattle,3,adult,milk
+SYNTHETIC,LF043,goat,7,young,meat
+SYNTHETIC,LF044,cattle,2,mixed,milk
+SYNTHETIC,LF044,buffalo,4,adult,milk
+SYNTHETIC,LF044,goat,5,mixed,meat
+SYNTHETIC,LF045,goat,8,adult,meat
+SYNTHETIC,LF045,chicken,18,young,eggs and meat
+SYNTHETIC,LF046,buffalo,1,adult,milk
+SYNTHETIC,LF047,cattle,6,young,milk
+SYNTHETIC,LF047,goat,3,adult,meat
+SYNTHETIC,LF047,chicken,27,young,eggs and meat
+SYNTHETIC,LF048,cattle,6,young,milk
+SYNTHETIC,LF048,goat,4,adult,meat
+SYNTHETIC,LF048,chicken,29,young,eggs and meat
+SYNTHETIC,LF049,cattle,2,adult,milk
+SYNTHETIC,LF049,buffalo,5,young,milk
+SYNTHETIC,LF049,goat,5,mixed,meat
+SYNTHETIC,LF050,buffalo,2,mixed,milk
+SYNTHETIC,LF050,goat,9,adult,meat
+SYNTHETIC,LF051,cattle,2,young,milk
+SYNTHETIC,LF051,goat,6,adult,meat
+SYNTHETIC,LF052,goat,4,mixed,meat
+SYNTHETIC,LF053,cattle,1,young,milk
+SYNTHETIC,LF053,goat,6,adult,meat
+SYNTHETIC,LF054,goat,7,mixed,meat
+SYNTHETIC,LF055,goat,4,young,meat
+SYNTHETIC,LF056,goat,5,adult,meat
+SYNTHETIC,LF056,chicken,34,adult,eggs and meat
+SYNTHETIC,LF057,cattle,3,young,milk
+SYNTHETIC,LF057,buffalo,1,young,milk
+SYNTHETIC,LF057,goat,6,mixed,meat
+SYNTHETIC,LF058,cattle,1,mixed,milk
+SYNTHETIC,LF058,goat,3,young,meat
+SYNTHETIC,LF059,goat,5,adult,meat
+SYNTHETIC,LF059,chicken,23,adult,eggs and meat
+SYNTHETIC,LF060,cattle,5,mixed,milk
+SYNTHETIC,LF060,buffalo,4,mixed,milk
+SYNTHETIC,LF061,cattle,6,young,milk
+SYNTHETIC,LF061,goat,5,adult,meat
+SYNTHETIC,LF061,chicken,25,young,eggs and meat
+SYNTHETIC,LF062,cattle,1,mixed,milk
+SYNTHETIC,LF062,goat,5,mixed,meat
+SYNTHETIC,LF063,chicken,33,adult,eggs and meat
+SYNTHETIC,LF064,cattle,3,adult,milk
+SYNTHETIC,LF064,buffalo,1,mixed,milk
+SYNTHETIC,LF065,cattle,4,young,milk
+SYNTHETIC,LF066,goat,4,mixed,meat
+SYNTHETIC,LF066,chicken,29,mixed,eggs and meat
+SYNTHETIC,LF067,goat,7,adult,meat
+SYNTHETIC,LF067,chicken,23,adult,eggs and meat
+SYNTHETIC,LF068,cattle,3,adult,milk
+SYNTHETIC,LF068,chicken,19,mixed,eggs and meat
+SYNTHETIC,LF069,goat,8,young,meat
+SYNTHETIC,LF069,chicken,27,mixed,eggs and meat
+SYNTHETIC,LF070,cattle,2,mixed,milk
+SYNTHETIC,LF070,goat,8,adult,meat
+SYNTHETIC,LF070,chicken,28,adult,eggs and meat
+SYNTHETIC,LF072,buffalo,2,mixed,milk
+SYNTHETIC,LF073,cattle,1,adult,milk
+SYNTHETIC,LF073,buffalo,1,adult,milk
+SYNTHETIC,LF074,cattle,5,young,milk
+SYNTHETIC,LF074,buffalo,1,mixed,milk
+SYNTHETIC,LF074,goat,7,adult,meat
+SYNTHETIC,LF075,goat,4,mixed,meat
+SYNTHETIC,LF075,chicken,23,mixed,eggs and meat
+SYNTHETIC,LF076,buffalo,2,mixed,milk
+SYNTHETIC,LF076,goat,4,adult,meat
+SYNTHETIC,LF076,chicken,31,adult,eggs and meat
+SYNTHETIC,LF077,buffalo,1,mixed,milk
+SYNTHETIC,LF077,chicken,29,mixed,eggs and meat
+SYNTHETIC,LF078,cattle,4,mixed,milk
+SYNTHETIC,LF078,buffalo,4,mixed,milk
+SYNTHETIC,LF078,goat,5,adult,meat
+SYNTHETIC,LF078,chicken,19,mixed,eggs and meat
+SYNTHETIC,LF079,cattle,2,adult,milk
+SYNTHETIC,LF079,buffalo,5,adult,milk
+SYNTHETIC,LF079,goat,6,young,meat
